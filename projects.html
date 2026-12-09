@@ -1,82 +1,109 @@
-<!doctype html>
-<html>
-    <head>
-        <title>
-    My Projects & Achievements
-        </title>
-    </head>
-    <body>
-<h1>My Projects & Achievements</h1>
-<p>A record of what I create, practise, and accomplish.</p>
-    
-        <a href="index.html">Home</a> |
-        <a href="aboutme.html">About Me</a> |
-        <a href="myskill.html">Skills & Education</a> |
-        <a href="projects.html">Projects & Achievements</a> |
-        <a href="media.html">My Media & Interests</a> |
-        <a href="contact.html">Contact Me</a>
-<h2>Featured Projects</h2>
-<h3>Project 1: My First Web Page</h3>
-<figure>
-     <img src="pro1.jpeg" alt="Schreenshou of my fist web page">
-     <figcaption>
-        My first attempt at building a web page with HTML
-     </figcaption>
-</figure>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projects & Achievements - Senet Anbesaw's personal portfolio website.">
+    <title>Projects & Achievements | Senet Anbesaw</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<p>This project helped me understand how HTML structures headings, paragraphs, links, and images.</p>
-<h4>What I Learned</h4>
-<ul>
-    <li>Creating a basic HTML document</li>
-   <li>Using headings and paragraphs</li>
-    <li>Adding links and images</li>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="Senet home">S<span>.</span></a>
+        <p class="tagline">Learning · Creating · Growing</p>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="">Home</a>
+            <a href="aboutme.html" class="">About Me</a>
+            <a href="myskill.html" class="">Skills &amp; Education</a>
+            <a href="projects.html" class="active">Projects &amp; Achievements</a>
+            <a href="media.html" class="">My Media &amp; Interests</a>
+            <a href="contact.html" class="">Contact Me</a>
+        </nav>
+    </div>
+</header>
 
-</ul>
-<hr>
-<h3> Project 2: Personal website</h3>
-<figure>
-    <img src="pro2.jpeg">
-    <figcaption>
-        A website documenting my learning and development.
-    </figcaption>
-</figure>
-<p>This website brings together my background, skills, projects, interests, and contact information.</p>
-<h4>Website sections</h4>
-<ol type="1">
-    <li>Personal information</li>
-     <ul type="cicle">
-        <li>Biography</li>
-        <li>Education</li>
-     </ul>
-     <li>My WOrk</li>
-     <ul type="circle">
-       <li> Projects</li>
-       <li>Achievements</li>
-    </ul>
-     
-</ol>
+<main>
 
-<h2>Achievements</h2>
-<ul>
-    <li><strong>Learning achievement:</strong>  Completed my first HTML page.</li>
-    <li><strong>Academic achievement:</strong>  Add a real academic achievement here.</li>
-    <li><strong>Personal achievement:</strong>  Add an achievement you are proud of.</li>
-</ul>
+<section class="page-intro">
+    <p class="eyebrow">My Work</p>
+    <h1>Featured <span class="accent">Projects.</span></h1>
+    <p class="lead">A record of what I create, practise, and accomplish.</p>
+</section>
 
-<h2>Project Files</h2>
-<p>Visitors can use the link below to download a sample project document.</p>
+<section class="section">
+    <div class="card-grid">
+        <article class="card">
+            <p class="card-label">Project 01</p>
+            <h2>My First Web Page</h2>
+            <figure>
+                <img src="pro1.jpeg" alt="Screenshot of my first web page">
+                <figcaption>Project 01 — My first experience building a web page.</figcaption>
+            </figure>
+            <p>My first attempt at building a web page with HTML. This project helped me understand how HTML structures headings, paragraphs, links, and images.</p>
+            <h4>What I Learned</h4>
+            <ul class="clean-list">
+                <li>Creating a basic HTML document</li>
+                <li>Using headings and paragraphs</li>
+                <li>Adding links and images</li>
+            </ul>
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Explore HTML documentation &#8594;</a>
+        </article>
+        <article class="card">
+            <p class="card-label">Project 02</p>
+            <h2>Personal Website</h2>
+            <figure>
+                <img src="pro2.jpeg" alt="Screenshot of my personal website">
+                <figcaption>Project 02 — A personal website documenting my development.</figcaption>
+            </figure>
+            <p>A website documenting my learning and development. It brings together my background, skills, projects, interests, and contact information.</p>
+            <h4>Website Sections</h4>
+            <ol class="clean-list">
+                <li>Personal information — biography and education</li>
+                <li>My work — projects and achievements</li>
+            </ol>
+            <a href="index.html">Explore my website &#8594;</a>
+        </article>
+    </div>
+</section>
 
-<a href="project-report.pdf"  download>Download My Project Report (PDF)</a>
+<section class="dark-section">
+    <p class="eyebrow">What I Have Accomplished</p>
+    <h2>Achievements.</h2>
+    <div class="achievement-grid">
+        <article class="achievement"><h3>Learning achievement</h3><p>Completed my first HTML page and practised the basic structure of a web document.</p></article>
+        <article class="achievement"><h3>Academic achievement</h3><p>Add a real academic achievement here, such as a completed course or an award.</p></article>
+        <article class="achievement"><h3>Personal achievement</h3><p>Add an achievement you are proud of and briefly explain why it matters to you.</p></article>
+    </div>
+</section>
 
-<h2>My Next Goals</h2>
-<p>My future projects will help me develop these abilities:</p>
-   <ul>
-    <li>Build a complete website with several connected pages.</li>
-    <li>Learn CSS to improve the appearance of my website.</li>
-    <li>Learn JavaScript to make my website interactive.</li>
-   </ul>
-<p>&copy; Senet Anbesaw. personal website.</p>
-<footer><p>Every project is an opportunity to learn something new.</p></footer>
+<section class="section">
+    <p class="eyebrow">Available Document</p>
+    <h2>Project Files.</h2>
+    <div class="card two-column">
+        <div><h3>Project Report</h3><p>Visitors can use the link to download a sample project document.</p></div>
+        <div><a class="button" href="project-report.pdf" download>Download Project Report (PDF) &#8595;</a></div>
+    </div>
+</section>
 
+<section class="section">
+    <p class="eyebrow">Looking Ahead</p>
+    <h2>My Next Goals.</h2>
+    <p>My future projects will help me develop these abilities:</p>
+    <ol class="number-list">
+        <li>Build a complete website with several connected pages.</li>
+        <li>Learn CSS to improve the appearance of my website.</li>
+        <li>Learn JavaScript to make my website interactive.</li>
+    </ol>
+</section>
+
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Senet Anbesaw. Personal website.</p>
+        <a href="contact.html">Get in touch &#8599;</a>
+    </div>
+</footer>
 </body>
 </html>

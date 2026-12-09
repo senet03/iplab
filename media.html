@@ -3,295 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Media</title>
+    <meta name="description" content="My Media & Interests - Senet Anbesaw's personal portfolio website.">
+    <title>My Media & Interests | Senet Anbesaw</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>My Media & Interests</h1>
- <p>The music I enjoy, the videos I watch, and the things I love learning.</p>   
-       
-        <a href="index.html">Home</a> |
-        <a href="aboutme.html">About Me</a> |
-        <a href="myskill.html">Skills & Education</a> |
-        <a href="projects.html">Projects & Achievements</a> |
-        <a href="media.html">My Media & Interests</a> |
-        <a href="contact.html">Contact Me</a>
-    
+
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="Senet home">S<span>.</span></a>
+        <p class="tagline">Learning · Creating · Growing</p>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="">Home</a>
+            <a href="aboutme.html" class="">About Me</a>
+            <a href="myskill.html" class="">Skills &amp; Education</a>
+            <a href="projects.html" class="">Projects &amp; Achievements</a>
+            <a href="media.html" class="active">My Media &amp; Interests</a>
+            <a href="contact.html" class="">Contact Me</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<section class="page-intro">
+    <p class="eyebrow">Music · Video · Learning</p>
+    <h1>My Media &amp; <span class="accent">Interests.</span></h1>
+    <p class="lead">The music I enjoy, the videos I watch, and the things I love learning.</p>
+</section>
+
+<section class="section">
     <h2>My Favourite Music</h2>
     <p>Music can help me relax, focus, and enjoy my free time. Here is an example of how to add audio to a web page.</p>
+    <div class="media-player">
+        <h3>A Track I Enjoy</h3>
+        <audio controls loop>
+            <source src="1000013568.mp3.m4a" type="audio/mp4">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+    <p>Replace this sample file with an audio file you have permission to use.</p>
+</section>
 
-<audio  controls   loop>
-    <source src="1000013568.mp3.m4a"  type="audio/mpeg">
-    Your browser does not support the audio element.>
-</audio>
-<p>Replace this sample file with an audio file you have permission to use.</p>
-<hr>
-<h2>My Favourite Videos</h2>
-<h3>A Video From My Collection</h3>
-<video controls loop width="400" height="300">
-    <source src="video_2026-11-01_21-35-03.mp4" type="video/mp4">
-    Your browser does not support the video <tag class=""></tag>
-</video>
-<p>I can use this section to share a learning video, a personal recording, or 
-    another video I am allowed to publish.
- </p>
-<hr>
-<h2>Learn from YouTube</h2>
-<p>I use online videos to learn new skills and explore ideas. The embedded video below is an example.</p>
+<section class="section">
+    <h2>My Favourite Videos</h2>
+    <p>Videos are another way I explore ideas, learn practical skills, and share experiences.</p>
+    <div class="media-player">
+        <h3>A Video from My Collection</h3>
+        <video controls loop>
+            <source src="video_2026-11-01_21-35-03.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </div>
+    <p>I can use this section to share a learning video, a personal recording, or another video I am allowed to publish.</p>
+</section>
 
-    <h2>HTML Full Course for Beginners</h2>
+<section class="section">
+    <div class="media-layout">
+        <div>
+            <p class="eyebrow">Online Learning</p>
+            <h2>Learn from YouTube.</h2>
+            <p>I use online videos to learn new skills and explore ideas. The embedded video below is an example.</p>
+            <a class="button button-outline" href="https://www.youtube.com/" target="_blank" rel="noopener">Explore YouTube &#8599;</a>
+        </div>
+        <div class="media-player">
+            <h3>HTML Full Course for Beginners</h3>
+            <iframe src="https://www.youtube.com/embed/pQN-pnXPaVg" title="HTML Full Course for Beginners" loading="lazy" allowfullscreen></iframe>
+        </div>
+    </div>
+</section>
 
-    <iframe
-        width="560"
-        height="315"
-        src="https://www.youtube.com/embed/pQN-pnXPaVg"
-        title="HTML Full Course"
-        allowfullscreen>
-    </iframe>
-<hr>
-<h2>Topics I Enjoy Exploring</h2>
-     <ul>
-                <li>Technology
-                    <ul type="circe" >
-                        <li>Web Development</li>
-                        <li>Software Engineering</li>
-                        <li>Mobile Application Development</li>
-                    </ul>
-                </li>
-
-                <li>Personal Development
-                    <ul  type="circe">
-                        <li>Communication Skills</li>
-                        <li>Learning English</li>
-                        <li>Time Management</li>
-                    </ul>
-                </li>
-
-                <li>Other Interests
-                    <ul  type="circe">
-                        <li>Listening to Music</li>
-                        <li>Learning Makeup</li>
-                        <li>Spending Time with Friends</li>
-                    </ul>
-                </li>
+<section class="section">
+    <h2>Topics I Enjoy Exploring.</h2>
+    <div class="card-grid">
+        <article class="card">
+            <h3>Technology</h3>
+            <ul class="clean-list">
+                <li>Web Development</li>
+                <li>Software Engineering</li>
+                <li>Mobile Application Development</li>
             </ul>
-<h2>Useful Learning Resources</h2>
-<p>These websites help me explore web technologies:</p>
-<ul>
-    <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN Web Docs</a></li>
-    <li><a href="https://www.w3schools.com/html/" target="_blank">W3Schools HTML Tutorial</a></li>
-    <li><a href="https://css-tricks.com/" target="_blank">CSS-Tricks</a></li>
-</ul>
-<p>&copy; 2026 John Doe. Personal website.</p>
-<footer><p>Stay curious. Keep learning.</p></footer>
-</body>
-
-</html>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Media & Interests</title>
-</head>
-<body>
-
-    <header>
-        <h1>My Media & Interests</h1>
-        <p>The music I enjoy, the videos I watch,
-           and the things I love learning.</p>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a> |
-        <a href="about.html">About Me</a> |
-        <a href="skills.html">Skills & Education</a> |
-        <a href="projects.html">Projects & Achievements</a> |
-        <a href="media.html">My Media & Interests</a> |
-        <a href="contact.html">Contact Me</a>
-    </nav>
-
-    <hr>
-
-    <main>
-
-        <section>
-            <h2>My Favourite Music</h2>
-
-            <p>
-                I enjoy listening to music because it helps
-                me relax, focus, and enjoy my free time.
-            </p>
-
-            <audio controls>
-                <source src="media/music.mp3" type="audio/mpeg">
-                Your browser does not support audio.
-            </audio>
-
-            <p>
-                Music is one of my favourite ways to relax
-                after studying.
-            </p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>My Favourite Videos</h2>
-
-            <h3>A Video from My Collection</h3>
-
-            <figure>
-                <video width="400" controls>
-                    <source src="media/video.mp4" type="video/mp4">
-                    Your browser does not support video.
-                </video>
-
-                <figcaption>
-                    A video from my personal collection.
-                </figcaption>
-            </figure>
-
-            <p>
-                I enjoy watching educational videos,
-                technology tutorials, and inspiring content.
-            </p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>Learn from YouTube</h2>
-
-            <p>
-                I use YouTube to learn programming,
-                web development, and new technologies.
-            </p>
-
-            <iframe
-                width="560"
-                height="315"
-                src="https://www.youtube.com/embed/UB1O30fR-EE"
-                title="HTML Tutorial for Beginners"
-                allowfullscreen>
-            </iframe>
-
-            <p>
-                <a href="https://www.youtube.com/"
-                   target="_blank">
-                    Watch More Videos on YouTube
-                </a>
-            </p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>Topics I Enjoy Exploring</h2>
-
-            <ul>
-                <li>Technology
-                    <ul>
-                        <li>Web Development</li>
-                        <li>Software Engineering</li>
-                        <li>Mobile Application Development</li>
-                    </ul>
-                </li>
-
-                <li>Personal Development
-                    <ul>
-                        <li>Communication Skills</li>
-                        <li>Learning English</li>
-                        <li>Time Management</li>
-                    </ul>
-                </li>
-
-                <li>Other Interests
-                    <ul>
-                        <li>Listening to Music</li>
-                        <li>Learning Makeup</li>
-                        <li>Spending Time with Friends</li>
-                    </ul>
-                </li>
+        </article>
+        <article class="card">
+            <h3>Personal Development</h3>
+            <ul class="clean-list">
+                <li>Communication Skills</li>
+                <li>Learning English</li>
+                <li>Time Management</li>
             </ul>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>Useful Learning Resources</h2>
-
-            <p>
-                These websites help me explore
-                web technologies:
-            </p>
-
-            <ul>
-                <li>
-                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"
-                       target="_blank">
-                        MDN HTML Guide
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.w3schools.com/html/"
-                       target="_blank">
-                        W3Schools HTML Tutorial
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://www.youtube.com/"
-                       target="_blank">
-                        YouTube
-                    </a>
-                </li>
+        </article>
+        <article class="card">
+            <h3>Other Interests</h3>
+            <ul class="clean-list">
+                <li>Listening to Music</li>
+                <li>Learning Makeup</li>
+                <li>Spending Time with Friends</li>
             </ul>
-        </section>
+        </article>
+    </div>
+</section>
 
-    </main>
+<section class="section">
+    <h2>Useful Learning Resources.</h2>
+    <p>These websites help me explore web technologies and discover new learning materials.</p>
+    <div class="resource-grid">
+        <article class="resource-card"><h3>MDN HTML Guide</h3><p>Documentation and practical explanations about HTML.</p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener">Visit MDN &#8594;</a></article>
+        <article class="resource-card"><h3>W3Schools HTML Tutorial</h3><p>Beginner-friendly lessons and examples for learning HTML.</p><a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">Visit W3Schools &#8594;</a></article>
+        <article class="resource-card"><h3>YouTube</h3><p>Video lessons, demonstrations, and educational content.</p><a href="https://www.youtube.com/" target="_blank" rel="noopener">Visit YouTube &#8594;</a></article>
+    </div>
+</section>
 
-    <hr>
-
-    <footer>
-        <p>&copy; 2026 Senet Anbesaw. All Rights Reserved.</p>
-        <p>Stay curious. Keep learning.</p>
-        <a href="index.html">Return to Home</a>
-    </footer>
-
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Senet Anbesaw. Personal website.</p>
+        <a href="contact.html">Get in touch &#8599;</a>
+    </div>
+</footer>
 </body>
 </html>
---->
-

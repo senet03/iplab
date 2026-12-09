@@ -1,56 +1,93 @@
-<!doctype html>
-<html>
-    <head>
-        <title>
-            my first page
-        </title>
-    </head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Home - Senet Anbesaw's personal portfolio website.">
+    <title>Home | Senet Anbesaw</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <body>
-        <h1>
-            Welcome To My World!
-        </h1>
-        <p>
-           <b> Hello i'm Senet Anbesaw. </b> 
-        </p>
-        <p>
-           Student | Future Professional | Lifelong Learner 
-        </p>
-        <img src="pic.jpg" alt="this is y picture" height="220"  width="220">
-        <p> I am passionate about learning, discovering new ideas,
-             and developing skills that will help me make a difference
-         </p>
-    <h2>Explore My website</h2>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="Senet home">S<span>.</span></a>
+        <p class="tagline">Learning · Creating · Growing</p>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="active">Home</a>
+            <a href="aboutme.html" class="">About Me</a>
+            <a href="myskill.html" class="">Skills &amp; Education</a>
+            <a href="projects.html" class="">Projects &amp; Achievements</a>
+            <a href="media.html" class="">My Media &amp; Interests</a>
+            <a href="contact.html" class="">Contact Me</a>
+        </nav>
+    </div>
+</header>
 
-       
-        <a href="index.html">Home</a> |
-        <a href="aboutme.html">About Me</a> |
-        <a href="myskill.html">Skills & Education</a> |
-        <a href="projects.html">Projects & Achievements</a> |
-        <a href="media.html">My Media & Interests</a> |
-        <a href="contact.html">Contact Me</a>
-     
-<h2> A Little About Me</h2>
-<p> i am some one who beleie in  continuous improvement.
-     I enjoy exploring my interests, learning useful skills,
-      and working toward my personal and professional goals 
-    </p>
- <a href=""> discover my story </a>
- <h2>what I'm working to wards </h2>
- <ul type="disc">
-    <li>
-        Developing valuable skills</li>
-    <li>Building useful projects</li>
-    <li>Growing personally and professionall</li>
- </ul>
+<main>
 
-<a href="">Explore my skills</a>
-<h2>My Personal Motto</h2>
-<blockquote> "small steps taken consistently lead so meaningful progress</blockquote>
-<h2>Explore My Work</h2>
-<p>Visit my <a href=""> projects and achievements</a>  to see what I have created and learned.</p>
-<footer>© 2026 Senet Anbesaw. Personal website.</footer> 
-<a href="" >get in touch</a>
+<section class="home-hero">
+    <div>
+        <p class="eyebrow">Personal Portfolio</p>
+        <h1>Welcome<br>to my <span class="accent">world.</span></h1>
+        <p class="hero-subtitle">Student / Future Professional / Lifelong Learner</p>
+        <p>Hello, I'm Senet Anbesaw. I am passionate about learning, discovering new ideas, and developing skills that will help me make a difference.</p>
+        <div class="button-row">
+            <a class="button" href="aboutme.html">Discover My Story &#8599;</a>
+            <a class="button button-outline" href="projects.html">Explore My Work</a>
+        </div>
+    </div>
+    <div class="hero-image-wrap">
+        <img class="hero-image" src="pic.jpg" alt="Portrait of Senet Anbesaw">
+        <span class="image-caption">A little about me — Senet Anbesaw</span>
+    </div>
+</section>
 
+<section class="section two-column">
+    <div>
+        <p class="eyebrow">About Me</p>
+        <h2>A journey of continuous growth.</h2>
+    </div>
+    <div>
+        <p>I am someone who believes in continuous improvement. I enjoy exploring my interests, learning useful skills, and working toward my personal and professional goals.</p>
+        <blockquote class="quote">“Small steps taken consistently lead to meaningful progress.”</blockquote>
+        <a class="button button-outline" href="aboutme.html">Discover My Story &#8599;</a>
+    </div>
+</section>
+
+<section class="dark-section">
+    <div class="two-column">
+        <div>
+            <p class="eyebrow">My Goals</p>
+            <h2>What I'm working toward.</h2>
+        </div>
+        <div>
+            <p>My goals are centered on learning, practical experience, and becoming a better version of myself.</p>
+            <ul class="goal-list">
+                <li><span>01</span> Developing valuable skills</li>
+                <li><span>02</span> Building useful projects</li>
+                <li><span>03</span> Growing personally and professionally</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <p class="eyebrow">Explore My Work</p>
+    <h2>Ideas become real through action.</h2>
+    <p class="lead">From academic work to personal experiments, I enjoy turning ideas into practical projects. Explore my work, achievements, and learning experiences.</p>
+    <div class="button-row">
+        <a class="button" href="projects.html">Explore My Projects &#8599;</a>
+        <a class="button button-outline" href="myskill.html">Explore My Skills</a>
+    </div>
+</section>
+
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>&copy; 2026 Senet Anbesaw. Personal website.</p>
+        <a href="contact.html">Get in touch &#8599;</a>
+    </div>
+</footer>
 </body>
 </html>
